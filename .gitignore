@@ -1,0 +1,7 @@
+img/orig/
+img/gen/
+.impeccable/
+img/thumbs/
+*.tmp
+graft/
+.ignore

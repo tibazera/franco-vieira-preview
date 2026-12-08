@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Franco & Vieira Advogados — Londrina, desde 1993</title>
+<meta name="description" content="Escritório de advocacia em Londrina-PR desde 1993. Direito condominial, imobiliário, trabalhista, empresarial, civil e criminal.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#14202B; --ink-2:#1E2D3A; --paper:#F6F7F5; --mist:#DCE3E6;
+  --slate:#5B6B76; --brass:#B08D57; --brass-l:#D4B987; --brass-d:#7E5F30;
+  --serif:"Cormorant Garamond",Georgia,serif; --sans:"Manrope",system-ui,sans-serif;
+  --w:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.7 var(--sans);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 28px}
+.eyebrow{font:600 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--brass-d)}
+.hero .eyebrow,.team .eyebrow,.contact .eyebrow{color:var(--brass-l)}
+h1,h2,h3,.facts b,.channels a,.channels span,.lead,.motto,.quote{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;letter-spacing:-.01em}
+h2{font-size:clamp(38px,5vw,60px);margin:18px 0 28px}
+h2 em,h1 em{font-style:normal;color:var(--brass-d)}
+.hero em,.team em,.contact em{color:var(--brass-l)}
+section{padding:120px 0}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,box-shadow .3s}
+header.solid{background:rgba(20,32,43,.96);box-shadow:0 1px 0 rgba(176,141,87,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:84px}
+.brand{display:flex;flex-direction:column;text-decoration:none;color:#fff;line-height:1}
+.brand b{font:500 26px var(--serif);letter-spacing:.02em}
+.brand span{font:600 11px var(--sans);letter-spacing:.34em;text-transform:uppercase;color:var(--brass-l);margin-top:6px}
+.nav ul{display:flex;gap:clamp(16px,1.8vw,30px);list-style:none}
+.nav ul a{color:#E6ECEF;text-decoration:none;font-size:14px;font-weight:500;letter-spacing:.04em;position:relative;padding:6px 0}
+.nav ul a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--brass-l);transition:width .35s}
+.nav ul a:hover::after{width:100%}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border:1px solid var(--brass);color:#fff;text-decoration:none;font:600 13px var(--sans);letter-spacing:.12em;text-transform:uppercase;transition:background .3s,color .3s}
+.btn:hover{background:var(--brass);color:var(--ink)}
+.btn.solid{background:var(--brass);color:var(--ink)}
+.btn.solid:hover{background:var(--brass-l)}
+.menu-btn{display:none;background:none;border:0;color:#fff;font:500 14px var(--sans);letter-spacing:.1em;cursor:pointer}
+
+/* hero */
+.hero{min-height:min(100vh,940px);background:var(--ink);color:#fff;display:flex;align-items:center;position:relative;overflow:hidden;padding:140px 0 90px}
+.hero::before{content:"1993";position:absolute;right:-2vw;bottom:-6vw;font:300 clamp(180px,30vw,440px)/1 var(--serif);color:transparent;-webkit-text-stroke:1px rgba(212,185,135,.22);pointer-events:none}
+.hero .wrap{position:relative;width:100%;display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%}
+.hero-photo::before{content:"";position:absolute;inset:-18px 18px 18px -18px;border:1px solid var(--brass)}
+.hero-photo figcaption{position:absolute;left:0;bottom:0;right:0;padding:40px 22px 18px;background:linear-gradient(transparent,rgba(20,32,43,.9));font-size:13px;color:#DCE3E6;letter-spacing:.04em}
+.hero h1{font-size:clamp(52px,8vw,112px);max-width:12ch;margin:26px 0 34px}
+.hero p{max-width:520px;color:#C6D0D6;font-size:18px;margin-bottom:44px}
+.hero .ctas{display:flex;gap:18px;flex-wrap:wrap}
+.hero .ctas .btn:not(.solid){border-color:rgba(255,255,255,.35)}
+.rule{white-space:nowrap;display:flex;align-items:center;gap:16px}
+.rule::before{content:"";width:48px;height:1px;background:var(--brass)}
+.facts{display:flex;gap:56px;margin-top:90px;padding-top:30px;border-top:1px solid rgba(255,255,255,.12);flex-wrap:wrap}
+.facts div{font-size:13px;color:#9FB0BA;letter-spacing:.04em}
+.facts b{display:block;font:500 34px var(--serif);color:#fff;margin-bottom:4px}
+
+/* sobre */
+.about{display:grid;grid-template-columns:1fr 1.15fr;gap:90px;align-items:start}
+.quote{font:400 clamp(28px,3.2vw,40px)/1.25 var(--serif);color:var(--ink);border-left:1px solid var(--brass);padding-left:32px}
+.quote small{display:block;font:600 12px var(--sans);font-style:normal;letter-spacing:.18em;text-transform:uppercase;color:var(--slate);margin-top:26px}
+.about p+p{margin-top:18px}
+.about p{color:#36444F}
+.portrait{margin-top:44px;position:relative}
+.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:60% 30%}
+.portrait::after{content:"";position:absolute;inset:16px -16px -16px 16px;border:1px solid var(--brass);z-index:-1}
+.brand{flex-direction:row;align-items:center;gap:14px}
+.brand img{width:40px;height:auto}
+.brand div{display:flex;flex-direction:column}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);margin-top:80px;border-top:1px solid var(--mist)}
+.pillars div{padding:34px 30px 0 0}
+.pillars h3{font-size:28px;margin-bottom:10px}
+.pillars p{font-size:15px;color:var(--slate)}
+
+/* áreas */
+.areas{background:#fff}
+.area-list{list-style:none;border-top:1px solid var(--mist)}
+.area-list li{display:grid;grid-template-columns:200px 1fr 1.2fr;align-items:center;gap:40px;padding:34px 0;border-bottom:1px solid var(--mist);transition:padding .35s}
+.area-list li:hover{padding-left:18px}
+.area-list img{width:200px;aspect-ratio:3/2;object-fit:cover;transition:transform .5s}
+.area-list li:hover img{transform:scale(1.03)}
+.area-list h3{font-size:clamp(30px,3.4vw,42px);transition:color .3s}
+.area-list li:hover h3{color:var(--brass-d)}
+.area-list p{color:var(--slate);font-size:16px;align-self:center}
+
+/* equipe */
+.team{background:var(--ink);color:#fff}
+.team h2{color:#fff}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.1);margin-top:60px}
+.member{background:var(--ink);padding:40px 34px;display:flex;flex-direction:column;gap:14px;transition:background .3s}
+.member:hover{background:var(--ink-2)}
+.member .mono{width:58px;height:58px;border:1px solid var(--brass);border-radius:50%;display:grid;place-items:center;font:500 22px var(--serif);letter-spacing:.06em;color:var(--brass-l)}
+.member h3{font-size:28px;line-height:1.15}
+.member .oab{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-l)}
+.member p{font-size:15px;color:#AFBCC4;flex:1}
+.member a{font-size:13px;color:#DCE3E6;text-decoration:none;padding-bottom:4px;border-bottom:1px solid rgba(212,185,135,.4);align-self:flex-start}
+.member a:hover{color:var(--brass-l)}
+.member.founder{background:var(--ink-2)}
+
+.member .photo{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;margin-bottom:10px;filter:saturate(.9)}
+.team-photo{margin-top:60px}
+.team-photo img{width:100%;aspect-ratio:21/9;object-fit:cover;object-position:50% 30%}
+.team-photo figcaption{font-size:13px;color:#9FB0BA;margin-top:12px;letter-spacing:.04em}
+
+
+/* social */
+.social{display:grid;grid-template-columns:1.2fr 1fr;gap:80px;align-items:center}
+.social p{color:#36444F}
+.partner{background:#fff;border:1px solid var(--mist);padding:44px;display:flex;flex-direction:column;align-items:center;gap:20px;text-align:center}
+.partner img{max-width:200px}
+.partner span{font-size:14px;color:var(--slate)}
+
+/* faq */
+.faq{background:#fff}
+.faq-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:80px}
+details{border-bottom:1px solid var(--mist);padding:26px 0}
+details:first-child{border-top:1px solid var(--mist)}
+summary{cursor:pointer;list-style:none;font:500 26px/1.3 var(--serif);display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brass);font-family:var(--sans);font-weight:400;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--slate);margin-top:14px;max-width:60ch}
+
+/* contato */
+.contact{background:var(--ink);color:#fff}
+.contact h2{color:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px}
+.channels{list-style:none;margin-top:10px}
+.channels li{padding:22px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.channels small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass-l);margin-bottom:6px}
+.channels a,.channels span{font:400 24px var(--serif);color:#fff;text-decoration:none}
+.channels a:hover{color:var(--brass-l)}
+form{display:grid;gap:22px}
+label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#9FB0BA;display:grid;gap:8px}
+input,textarea{font:400 17px var(--sans);color:#fff;background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.25);padding:12px 4px;transition:border-color .3s}
+input:focus,textarea:focus{outline:none;border-color:var(--brass)}
+textarea{resize:vertical;min-height:110px}
+form .btn{justify-self:start;cursor:pointer;font-family:var(--sans)}
+.map{margin-top:80px;position:relative}
+.map iframe{display:block;width:100%;height:420px;border:0;filter:saturate(.85)}
+.map .btn{position:absolute;left:52px;bottom:24px;background:var(--ink)}
+@media (max-width:900px){.map iframe{height:320px}.map .btn{left:40px}}
+.hero-photo img,.hero-photo::before,.hero-photo figcaption,.portrait img,.portrait::after,.member .photo,.area-list img,.map iframe,.partner{border-radius:8px}
+.area-list li{overflow:visible}.area-list img{overflow:hidden}
+.art-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:20px}
+.art{display:flex;flex-direction:column;gap:16px;padding:40px;border:1px solid var(--mist);border-radius:8px;text-decoration:none;background:#fff;transition:border-color .3s,transform .3s}
+.art:hover{border-color:var(--brass);transform:translateY(-3px)}
+.art-meta{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass-d)}
+.art h3{font-size:32px;line-height:1.15}
+.art p{color:var(--slate);font-size:15px}
+.art-link{margin-top:auto;font-size:14px;font-weight:600;color:var(--ink);border-bottom:1px solid var(--brass);align-self:flex-start;padding-bottom:5px}
+@media (max-width:900px){.art-grid{grid-template-columns:1fr}.art{padding:28px}}
+.team-cta{justify-content:center;background:var(--ink-2)!important}
+.team-cta .eyebrow{color:var(--brass-l)}
+.team-cta h3{font-size:34px}
+.team-cta p{flex:0}
+.team-cta .btn{border-bottom:1px solid var(--brass);color:var(--ink);margin-top:8px}
+/* v2 */
+.hero{min-height:min(100vh,980px);padding:0;display:flex;flex-direction:column;justify-content:flex-end}
+.hero::before{content:none}
+.hero-bg{position:absolute;inset:0 0 0 auto;width:62%;height:100%;object-fit:cover;object-position:50% 20%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 40%,rgba(20,32,43,.5) 47%,rgba(20,32,43,0) 58%),linear-gradient(0deg,var(--ink) 0,rgba(20,32,43,0) 30%)}
+.hero .wrap{position:relative;z-index:1;display:block;padding-top:160px}
+.hero h1{font-size:clamp(44px,5.6vw,84px);max-width:11ch;line-height:1.04;margin:0 0 30px;text-wrap:balance}
+.hero p{max-width:470px}
+.hero .facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:72px;margin-top:80px;padding:30px 28px 50px;border-top:1px solid rgba(212,185,135,.25)}
+.facts b{font-size:40px}
+.about-sec{padding-top:140px}
+.about{grid-template-columns:.9fr 1.1fr;gap:96px;align-items:center}
+.about h2{margin-top:0}
+.portrait{margin:0}
+.portrait img{aspect-ratio:4/5;object-position:58% 30%}
+.about .quote{margin-top:40px;font-size:clamp(26px,2.6vw,34px)}
+.pillars{margin-top:110px}
+.area-grid{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:20px}
+.area{position:relative;border-radius:8px;overflow:hidden;background:var(--ink);color:#fff;aspect-ratio:4/5;display:flex;align-items:flex-end}
+.area img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.area::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,32,43,.96) 18%,rgba(20,32,43,.35) 55%,rgba(20,32,43,0) 80%)}
+.area>div{position:relative;z-index:1;padding:30px}
+.area h3{font-size:32px;color:#fff;margin-bottom:10px}
+.area p{font-size:15px;color:#C6D0D6;max-height:0;opacity:0;overflow:hidden;transition:max-height .5s,opacity .5s}
+.area:hover img{transform:scale(1.05)}
+.area:hover p,.area:focus-within p{max-height:120px;opacity:1}
+@media (hover:none){.area p{max-height:none;opacity:1}}
+@media (max-width:900px){
+  .hero-bg{width:100%;opacity:.45}
+  .hero::after{background:linear-gradient(0deg,var(--ink) 10%,rgba(20,32,43,.55) 60%,rgba(20,32,43,.3))}
+  .hero .facts{grid-template-columns:repeat(3,auto);gap:24px}
+  .facts b{font-size:28px}
+  .area-grid{grid-template-columns:1fr}
+  .area{aspect-ratio:4/3}
+  .area p{max-height:none;opacity:1}
+}
+.lead{font:400 26px/1.3 var(--serif);color:var(--slate);margin:-12px 0 22px}
+.initiatives{list-style:none;margin-top:34px;border-top:1px solid var(--mist)}
+.initiatives li{padding:18px 0;border-bottom:1px solid var(--mist);color:var(--slate);font-size:15px}
+.initiatives b{display:block;font:500 22px var(--serif);color:var(--ink);margin-bottom:2px}
+.hero-team{position:absolute;top:0;right:0;bottom:0;width:60%;display:grid;grid-template-columns:1fr 1.25fr 1fr;align-items:end}
+.hero-team img{width:100%;height:74%;object-fit:cover;object-position:50% 8%}
+.hero-team img:nth-child(2){height:84%;position:relative;z-index:1;box-shadow:0 0 60px rgba(0,0,0,.45)}
+.hero .btn:not(.solid){background:rgba(20,32,43,.6);border-color:var(--brass-l);color:#fff}
+.hero .btn:not(.solid):hover{background:var(--brass);color:var(--ink)}
+.btn{border-width:1.5px;font-size:14px;padding:17px 30px}
+.nav ul a,header .btn{white-space:nowrap}
+header .btn{padding:13px 20px;font-size:12px;background:var(--brass);color:var(--ink);border-color:var(--brass)}
+header .btn:hover{background:var(--brass-l)}
+@media (max-width:900px){.hero-team{width:100%;opacity:.4}}
+.social-head{display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:end;margin-bottom:60px}
+.social-head h2{margin:0}
+.social-head p{color:#36444F}
+.pillars-social{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.pillars-social li{background:#fff;border:1px solid var(--mist);border-radius:8px;padding:40px 34px;transition:border-color .3s,transform .3s}
+.pillars-social li:hover{border-color:var(--brass);transform:translateY(-3px)}
+.pillars-social svg{color:var(--brass-d);margin-bottom:26px}
+.pillars-social h3{font-size:28px;margin-bottom:10px}
+.pillars-social p{font-size:15px;color:var(--slate)}
+.partner-strip{display:flex;align-items:center;gap:36px;margin-top:28px;padding:28px 34px;border-radius:8px;background:var(--ink);color:#C6D0D6}
+.partner-strip img{width:170px;border-radius:4px;flex:none}
+.partner-strip b{color:#fff;font-weight:600}
+@media (max-width:900px){.social-head,.pillars-social{grid-template-columns:1fr;gap:20px}.partner-strip{flex-direction:column;align-items:flex-start}}
+.articles{padding-top:20px}
+.commit{background:var(--ink);color:#fff}
+.commit h2{color:#fff}
+.commit-grid{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.1);border-radius:8px;overflow:hidden;margin-top:20px}
+.commit-grid>li{background:var(--ink);padding:44px 36px}
+.commit-grid svg{color:var(--brass-l);margin-bottom:24px}
+.commit-grid h3{font-size:28px;margin-bottom:12px}
+.commit-grid p{font-size:15px;color:#AFBCC4}
+.commit-grid details{margin-top:18px;border:0;padding:0}
+.commit-grid summary{font:600 14px var(--sans);letter-spacing:.01em;color:var(--brass-l);display:inline-flex}
+.commit-grid summary::after{content:none}
+.commit-grid details p,.commit-grid details li{margin-top:12px;font-size:14px;color:#AFBCC4}
+.commit-grid details ul{padding-left:18px}
+.motto{font:400 clamp(26px,3vw,38px)/1.2 var(--serif);color:var(--brass-l);text-align:center;margin-top:70px}
+@media (max-width:900px){.commit-grid{grid-template-columns:1fr}}
+/* v3: números, menu, botões */
+.facts b,.channels a,.channels span,.stat,.diff b,.art h3,.member h3,.wm b{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+.brand,.brand b{white-space:nowrap}
+.nav{gap:28px}
+.nav ul a{font-size:14.5px;color:#fff;opacity:.78;transition:opacity .25s,color .25s}
+.nav ul a:hover,.nav ul a.on{opacity:1;color:var(--brass-l)}
+.nav ul a::after{height:2px;bottom:-4px}
+.nav ul a::after{width:100%!important;transform:scaleX(0);transform-origin:right;transition:transform .45s cubic-bezier(.7,0,.2,1)}
+.nav ul a:hover::after,.nav ul a.on::after{transform:scaleX(1);transform-origin:left}
+header.solid{backdrop-filter:blur(10px);background:rgba(20,32,43,.88)}
+.btn{position:relative;overflow:hidden;isolation:isolate;border-radius:2px;gap:12px;transition:color .35s,border-color .35s,transform .35s,box-shadow .35s}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--brass-l);transform:scaleX(0);transform-origin:right;transition:transform .45s cubic-bezier(.7,0,.2,1)}
+.btn:hover::before{transform:scaleX(1);transform-origin:left}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -12px rgba(0,0,0,.55);color:var(--ink);border-color:var(--brass-l)}
+.btn .arr{transition:transform .35s}
+.btn:hover .arr{transform:translateX(4px)}
+.btn.solid{background:linear-gradient(135deg,#C9A66B,#A8834C);border-color:transparent;color:var(--ink);box-shadow:0 6px 16px -10px rgba(0,0,0,.5)}
+.hero .btn:not(.solid):hover,header .btn:hover{background:transparent}
+/* v4 botões */
+.btn{font:600 15.5px/1 var(--sans);letter-spacing:0;text-transform:none;border-radius:999px;padding:8px 8px 8px 26px;gap:16px;min-height:54px}
+.btn .arr{width:38px;height:38px;padding:11px;border-radius:50%;background:rgba(255,255,255,.12);box-sizing:border-box;transition:transform .45s cubic-bezier(.7,0,.2,1),background .35s}
+.btn.solid .arr{background:var(--ink);color:var(--brass-l)}
+.btn:hover .arr{transform:translateX(3px) rotate(-45deg);background:var(--ink);color:var(--brass-l)}
+.btn::before{border-radius:inherit}
+header .btn{min-height:46px;font-size:14.5px;padding:5px 5px 5px 20px}
+header .btn .arr{width:34px;height:34px;padding:10px}
+form .btn{border:0}
+.brand{gap:14px}
+.brand .mark{width:50px;height:auto;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.brand .word{width:clamp(190px,17vw,250px);height:auto}
+.brand:hover .mark{transform:rotate(-8deg) scale(1.06)}
+.nav{height:96px}
+header.solid .nav{height:78px}
+.nav{transition:height .35s}
+.foot-logo{width:300px;max-width:70vw;margin:0 auto 28px;display:block}
+@media (max-width:900px){.brand .mark{width:40px}.brand .word{width:170px}}
+.channels li{padding:14px 0}
+.channels a,.channels span{font-size:19px}
+.contact h2{font-size:clamp(34px,4vw,50px)}
+.contact-side{display:grid;gap:40px;align-content:start}
+form .btn{justify-self:start;width:auto;min-height:50px;font-size:15px}
+form{gap:18px}
+textarea{min-height:90px}
+.map{margin:36px 0 0}
+.map iframe{height:auto;aspect-ratio:1/1;max-height:460px;border-radius:8px}
+.map .btn{left:16px;bottom:16px;min-height:46px;font-size:14px}
+@media (max-width:900px){.map iframe{aspect-ratio:1/1;height:auto}}
+.member{transition:background .3s,opacity .45s,filter .45s}
+.member .photo{transition:transform .7s cubic-bezier(.2,.8,.2,1),filter .5s}
+.member:has(.photo){overflow:hidden}
+.team-grid:hover .member:not(:hover):not(.team-cta){opacity:.4;filter:grayscale(.8)}
+.member:hover .photo{transform:scale(1.04);filter:saturate(1.08) contrast(1.04)}
+.member:hover h3{color:var(--brass-l);transition:color .3s}
+.wm{display:flex;flex-direction:column;align-items:center;line-height:1}
+.wm b{font:500 27px var(--serif);letter-spacing:.06em;color:#D4B987;white-space:nowrap}
+.wm span{font:600 11px var(--sans);letter-spacing:.42em;color:#fff;margin-top:6px;padding-left:.42em}
+.foot-logo{display:flex;flex-direction:column;align-items:center;gap:14px;width:auto;margin:0 auto 30px}
+.foot-logo .mark{width:64px}
+.foot-logo .wm b{font-size:34px}
+@media (max-width:900px){.wm b{font-size:22px}}
+.diff{margin-top:90px;display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center}
+.diff-photo{margin:0}
+.diff-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px}
+.diff-t{font-size:30px}
+.diff ul{list-style:none;display:grid;gap:26px;margin-top:26px}
+.diff-t{font-size:clamp(32px,3.4vw,44px)!important}
+.diff li{font-size:15px;color:var(--slate);border-left:2px solid var(--brass);padding-left:18px}
+.diff b{display:block;font:500 21px var(--serif);color:var(--ink);margin-bottom:4px}
+.consent{flex-direction:row;display:flex;gap:10px;align-items:flex-start;text-transform:none;letter-spacing:0;font-size:13px;color:#AFBCC4}
+.consent input{width:18px;height:18px;margin-top:2px;accent-color:var(--brass);flex:none}
+.foot-grid{display:grid;grid-template-columns:1.2fr 1fr 1.2fr .8fr;gap:40px;align-items:start;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.08)}
+.foot-grid .foot-logo{margin:0;align-items:flex-start}
+.foot-grid .foot-logo .wm{align-items:flex-start}
+.foot-grid .foot-logo .wm b{font-size:26px}
+.foot-grid .foot-logo .mark{width:52px}
+.foot-grid small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass-l);margin-bottom:10px}
+.foot-grid p{line-height:1.9;color:#AFBCC4}
+.foot-grid a{color:#AFBCC4;text-decoration:none}
+.foot-grid a:hover{color:var(--brass-l)}
+footer{padding:64px 0 28px!important}
+footer .foot-bottom{padding-top:24px}
+@media (max-width:900px){.diff,.diff ul,.foot-grid{grid-template-columns:1fr}}
+.nav{gap:0}
+.nav>ul{margin-left:auto;margin-right:32px;gap:clamp(14px,1.6vw,26px)}
+header .brand .wm b{font-size:23px}
+header .brand .mark{width:44px}
+.skip{position:fixed;left:16px;top:-60px;z-index:100;background:var(--brass);color:var(--ink);padding:12px 18px;border-radius:6px;font-weight:600;text-decoration:none;transition:top .2s}
+.skip:focus{top:16px}
+.member a,.foot-grid a,.channels a{display:inline-block;padding-top:6px;padding-bottom:6px}
+.btn,summary,.area,.menu-btn,label.consent{cursor:pointer}
+.menu-btn{min-height:44px;padding:0 8px}
+.preview-bar{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:60;background:rgba(14,23,31,.92);color:#D4B987;font:500 12.5px var(--sans);padding:9px 16px;border-radius:999px;border:1px solid rgba(212,185,135,.35);white-space:nowrap}
+footer{background:#0E171F;color:#7E8F99;font-size:13px;padding:40px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{color:#AFBCC4}
+
+.wa{position:fixed;right:24px;bottom:24px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .3s}
+.wa:hover{transform:scale(1.08)}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+@media (max-width:1180px){.nav ul a{font-size:13px}.nav .btn{display:none}.hero-team{width:52%}.hero h1{max-width:9ch}}
+@media (max-width:900px){
+  section{padding:84px 0}
+  .menu-btn{display:block}
+  .nav ul{position:fixed;inset:84px 0 auto;flex-direction:column;gap:0;background:var(--ink);padding:10px 28px 30px;display:none}
+  .nav ul.open{display:flex}
+  .nav ul a{display:block;padding:16px 0;font-size:16px}
+  .nav .btn{display:none}
+  .rule{white-space:normal}
+  .hero-photo::before{inset:-10px 10px 10px -10px}
+  .hero .wrap,.about,.social,.faq-grid,.contact-grid{grid-template-columns:minmax(0,1fr);gap:50px}
+  .pillars,.team-grid{grid-template-columns:1fr}
+  .member.founder{grid-column:auto;display:flex}
+  .area-list li{grid-template-columns:1fr;gap:10px}
+  .area-list img{width:100%;aspect-ratio:16/9;margin-bottom:8px}
+  .facts{gap:32px}
+}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LegalService","name":"Franco & Vieira Advogados","foundingDate":"1993","telephone":"+55-43-3026-2696","email":"francoevieiraadvogados@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Travessa Padre Almeida, 45 - Jardim Petrópolis","addressLocality":"Londrina","addressRegion":"PR","addressCountry":"BR"},"areaServed":"BR","sameAs":["https://www.instagram.com/francoevieiraadvogados/"]}</script>
+</head>
+<body>
+<div class="preview-bar">Prévia de redesign · proposta para Franco &amp; Vieira Advogados</div>
+<a class="skip" href="#escritorio">Pular para o conteúdo</a>
+
+<header id="top">
+  <nav class="wrap nav" aria-label="Principal">
+    <a href="#inicio" class="brand" aria-label="Franco &amp; Vieira Advogados — início"><img class="mark" src="img/logo.png" alt=""><div class="wm"><b>FRANCO &amp; VIEIRA</b><span>ADVOGADOS</span></div></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul id="menu">
+      <li><a href="#escritorio">O escritório</a></li>
+      <li><a href="#areas">Áreas de atuação</a></li>
+      <li><a href="#equipe">Equipe</a></li>
+      <li><a href="#social">Social</a></li>
+      <li><a href="#artigos">Artigos</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <a class="btn" href="https://wa.link/k0qv8b" target="_blank" rel="noopener">Agendar conversa<svg class="arr" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-team" aria-hidden="true">
+    <img src="img/h-mauricio.jpg" alt="">
+    <img src="img/h-adiloar.jpg" alt="">
+    <img src="img/h-nara.jpg" alt="">
+  </div>
+  <div class="wrap">
+    <h1>Há 33 anos, cuidando do que é <em>seu</em>.</h1>
+    <p>Família, patrimônio, empresa, condomínio. Desde 1993 em Londrina, com advogados especialistas e o atendimento de quem conhece o seu nome.</p>
+    <div class="ctas">
+      <a class="btn solid" href="https://wa.link/k0qv8b" target="_blank" rel="noopener">Falar pelo WhatsApp<svg class="arr" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+      <a class="btn" href="#areas">Ver áreas de atuação<svg class="arr" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+    </div>
+  </div>
+  <div class="wrap facts">
+    <div><b>1993</b>fundação em Londrina</div>
+    <div><b>6</b>áreas do Direito</div>
+    <div><b>PR · SP</b>inscrições na OAB</div>
+  </div>
+</section>
+
+<section id="escritorio" class="about-sec">
+  <div class="wrap about">
+    <figure class="portrait reveal"><img src="img/adiloar.jpg" alt="Dra. Adiloar Franco Zemuner em seu escritório" loading="lazy"></figure>
+    <div class="reveal">
+      <h2>Uma história construída sobre <em>confiança</em>.</h2>
+      <p>Fundado em agosto de 1993 pela Dra. Adiloar Franco Zemuner, doutora em Direito Civil e professora de Direito Civil e Empresarial na UEL, o escritório nasceu do compromisso com princípios cristãos e éticos na prática da advocacia.</p>
+      <p>A equipe cresceu com advogados especializados nas principais áreas do Direito, sem abrir mão do que nos define: atendimento personalizado, excelência técnica e sigilo profissional absoluto.</p>
+      <p class="quote">“Confiança, ética e proteção: princípios que nos guiam.”<small>Dra. Adiloar Franco Zemuner, fundadora</small></p>
+    </div>
+  </div>
+  <div class="wrap pillars reveal">
+    <div><h3>Missão</h3><p>Ser referência em confiança e transparência na assessoria jurídica.</p></div>
+    <div><h3>Visão</h3><p>Trazer tranquilidade aos clientes com soluções sólidas e prevenção de conflitos.</p></div>
+    <div><h3>Valores</h3><p>Confiança, transparência e honestidade em cada atendimento.</p></div>
+  </div>
+  <div class="wrap diff reveal">
+    <figure class="diff-photo"><img src="img/sala.jpg" alt="Sala de atendimento do escritório Franco &amp; Vieira em Londrina" loading="lazy"></figure>
+    <div>
+    <h3 class="diff-t">Diferenciais</h3>
+    <ul>
+      <li><b>Atendimento personalizado</b>Cada cliente é acompanhado de perto, com retorno claro em todas as etapas.</li>
+      <li><b>33 anos de experiência e ética</b>Uma trajetória construída desde 1993 sobre confiança e seriedade.</li>
+      <li><b>Equipe especializada</b>Advogados dedicados às principais áreas do Direito, trabalhando em conjunto.</li>
+    </ul>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="wrap">
+    <h2 class="reveal">Onde podemos <em>ajudar</em>.</h2>
+    <ul class="area-grid">
+      <li class="area reveal"><img src="img/area-condominial.jpg" alt="" loading="lazy"><div><h3>Direito Condominial</h3><p>Gestão e resolução de conflitos em condomínios, assembleias, contratos e cobrança de inadimplência.</p></div></li>
+      <li class="area reveal"><img src="img/area-imobiliario.jpg" alt="" loading="lazy"><div><h3>Direito Imobiliário</h3><p>Compra e venda de imóveis, regularização de propriedades, contratos e questões possessórias.</p></div></li>
+      <li class="area reveal"><img src="img/area-trabalhista.jpg" alt="" loading="lazy"><div><h3>Direito Trabalhista</h3><p>Consultoria para empresas e trabalhadores: contratos, rescisões, defesa e prevenção de litígios.</p></div></li>
+      <li class="area reveal"><img src="img/area-empresarial.jpg" alt="" loading="lazy"><div><h3>Direito Empresarial</h3><p>Assessoria a empresas, acordos comerciais e execução de dívidas.</p></div></li>
+      <li class="area reveal"><img src="img/area-civil.jpg" alt="" loading="lazy"><div><h3>Direito Civil</h3><p>Responsabilidade civil, contratos, família e sucessões.</p></div></li>
+      <li class="area reveal"><img src="img/area-criminal.jpg" alt="" loading="lazy"><div><h3>Direito Criminal</h3><p>Defesa em casos complexos, inclusive crimes financeiros e Tribunal do Júri, com análise de provas e recursos até os tribunais superiores.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="team" id="equipe">
+  <div class="wrap">
+    <h2 class="reveal">Os <em>advogados</em>.</h2>
+    <div class="team-grid">
+      <article class="member founder reveal">
+        <img class="photo" src="img/adiloar-retrato.jpg" alt="" loading="lazy">
+        <h3>Dra. Adiloar Franco Zemuner</h3>
+        <span class="oab">Fundadora · OAB/PR 09.993</span>
+        <p>Doutora em Direito Civil, formada pela UEPG e professora na UEL. Contratos, família e sucessões, empresarial, trabalhista patronal, imobiliário e condominial.</p>
+        <a href="https://www.instagram.com/adiloarfranco" target="_blank" rel="noopener">@dra.adiloar.franco</a>
+      </article>
+      <article class="member reveal">
+        <img class="photo" src="img/mauricio.jpg" alt="" loading="lazy">
+        <h3>Dr. Mauricio dos Santos Vieira</h3>
+        <span class="oab">OAB/PR 59.795</span>
+        <p>Civil, trabalhista patronal, condominial, empresarial e imobiliário.</p>
+        <a href="https://www.instagram.com/mauriciovieira_advogado" target="_blank" rel="noopener">@mauriciovieira_advogado</a>
+      </article>
+      <article class="member reveal">
+        <img class="photo" src="img/andre.jpg" alt="" loading="lazy">
+        <h3>Dr. Andre Dias</h3>
+        <span class="oab">OAB/PR 112.109 · OAB/SP 516.153</span>
+        <p>Civil, imobiliário, administrativo e eleitoral.</p>
+        <a href="https://www.instagram.com/andrediasrev/" target="_blank" rel="noopener">@andrediasrev</a>
+      </article>
+      <article class="member reveal">
+        <img class="photo" src="img/nara.jpg" alt="" loading="lazy">
+        <h3>Dra. Nara Santos Polizzel</h3>
+        <span class="oab">OAB/PR 113.495</span>
+        <p>Civil, família e criminal.</p>
+        <a href="https://www.instagram.com/adv.narapolizzel" target="_blank" rel="noopener">@adv.narapolizzel</a>
+      </article>
+      <article class="member reveal">
+        <img class="photo" src="img/camila.jpg" alt="" loading="lazy">
+        <h3>Dra. Camila Quaglio Corsini Bassos</h3>
+        <span class="oab">OAB/PR 78.748</span>
+        <p>Condominial, trabalhista e previdenciário.</p>
+        <a href="https://www.instagram.com/camila.corsini" target="_blank" rel="noopener">@camila.corsini</a>
+      </article>
+      <div class="member team-cta reveal">
+        <h3>Converse com o especialista certo para o seu caso.</h3>
+        <p>Conte brevemente a sua situação e indicaremos o advogado da área.</p>
+        <a class="btn solid" href="https://wa.link/k0qv8b" target="_blank" rel="noopener">Falar pelo WhatsApp<svg class="arr" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="social" class="social-sec">
+  <div class="wrap">
+    <div class="social-head reveal">
+      <h2>Responsabilidade <em>social</em>.</h2>
+      <p>Nosso escritório acredita e realiza o devolver à comunidade parte do que recebeu. Por isso, dedicamos parte do nosso trabalho a ações de responsabilidade social, realizando atendimentos jurídicos <i>pro bono</i> e participando de projetos de apoio à comunidade local.</p>
+    </div>
+    <ul class="pillars-social">
+      <li class="reveal"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 40s-14-8.5-14-19a8 8 0 0 1 14-5.3A8 8 0 0 1 38 21c0 10.5-14 19-14 19z"/><path d="M17 22h5l2-4 3 8 2-4h3"/></svg><h3>Assistência pro bono</h3><p>Orientação e atuação jurídica gratuita para pessoas em situação de vulnerabilidade.</p></li>
+      <li class="reveal"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 24l7-7 6 2 5-4 6 1 12 9"/><path d="M42 25l-9 9-4-2-3 3-4-2-3 3-6-6"/><path d="M19 19l7 6"/></svg><h3>Parcerias institucionais</h3><p>Trabalho conjunto com entidades sociais para ampliar o acesso à Justiça.</p></li>
+      <li class="reveal"><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 8v32M14 40h20M10 14h28"/><path d="M14 14l-6 12h12zM34 14l-6 12h12z"/><circle cx="24" cy="8" r="2"/></svg><h3>Cidadania e equidade</h3><p>O Direito usado como ferramenta para reduzir desigualdades e garantir direitos.</p></li>
+    </ul>
+    <div class="partner-strip reveal">
+      <img src="img/guarda-mirim.webp" alt="Associação Guarda Mirim de Londrina" loading="lazy">
+      <p><b>Parceiro: Guarda Mirim de Londrina.</b> Apoiamos a formação cidadã e profissional de jovens aprendizes, com acompanhamento psicossocial e preparo para o primeiro emprego.</p>
+    </div>
+  </div>
+</section>
+
+<section class="articles" id="artigos">
+  <div class="wrap">
+    <h2 class="reveal">Produção <em>acadêmica</em>.</h2>
+    <div class="art-grid">
+      <a class="art reveal" href="artigos/impactos-modernidade-condominios.pdf" target="_blank" rel="noopener">
+        <span class="art-meta">Direito Condominial · agosto de 2025</span>
+        <h3>Dos impactos da modernidade em condomínios</h3>
+        <span class="art-link">Ler artigo (PDF, 12 páginas)</span>
+      </a>
+      <a class="art reveal" href="artigos/mc12-omc-agronegocio.pdf" target="_blank" rel="noopener">
+        <span class="art-meta">Direito Empresarial · agosto de 2025</span>
+        <h3>Dos influxos da MC12 da OMC e o comércio do agronegócio no Brasil</h3>
+        <p>Por Dra. Adiloar Franco Zemuner. Os acordos da OMC sobre agricultura apresentados na 12ª Conferência Ministerial e seus efeitos no agronegócio brasileiro.</p>
+        <span class="art-link">Ler artigo (PDF, 16 páginas)</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="commit" id="compromissos">
+  <div class="wrap">
+    <h2 class="reveal">Nossos <em>compromissos</em>.</h2>
+    <ul class="commit-grid">
+      <li class="reveal"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="28" r="10"/><path d="M18 19L13 6h8l3 7 3-7h8l-5 13"/><path d="M24 23l1.6 3.2 3.4.5-2.5 2.4.6 3.4-3.1-1.6-3.1 1.6.6-3.4-2.5-2.4 3.4-.5z"/></svg><h3>Certificações e prêmios</h3><p>Ao longo dos anos, conquistamos diversas certificações e prêmios que reforçam nosso compromisso com a qualidade e a ética. Estes reconhecimentos são fruto de um trabalho dedicado e focado em atender nossos clientes da melhor forma possível.</p></li>
+      <li class="reveal"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6l15 5v11c0 9.5-6.4 17-15 20-8.6-3-15-10.5-15-20V11z"/><path d="M18 24l4.5 4.5L31 20"/></svg><h3>Política de privacidade</h3><p>Respeitamos a privacidade dos nossos clientes e garantimos a proteção de seus dados pessoais. Seguimos a LGPD e adotamos todas as medidas necessárias para assegurar que seus dados sejam mantidos seguros e usados de forma ética e transparente.</p></li>
+      <li class="reveal"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="11" y="21" width="26" height="19" rx="2"/><path d="M16 21v-6a8 8 0 0 1 16 0v6"/><circle cx="24" cy="30" r="2.2"/><path d="M24 32v3"/></svg><h3>Sigilo profissional</h3><p>O sigilo profissional é um dos pilares que sustentam a relação de confiança entre advogado e cliente: um dever ético e jurídico, cuja observância é imprescindível.</p>
+        <details><summary>Ler a política completa</summary>
+          <p>Nosso escritório atua com absoluto respeito à confidencialidade de todas as informações compartilhadas, sejam elas transmitidas de forma verbal, escrita ou eletrônica. Reconhecemos que, para garantir uma defesa eficiente e estratégica, é essencial que o cliente tenha plena segurança de que suas informações serão tratadas com a máxima discrição e proteção.</p>
+          <p>Conforme previsto no Art. 25 do Código de Ética e Disciplina da Ordem dos Advogados do Brasil (OAB), o dever de sigilo abrange todos os fatos de que o advogado tenha conhecimento no exercício da profissão, sendo sua violação considerada falta grave, passível de sanções disciplinares.</p>
+          <p>Assim, reafirmamos nosso compromisso de:</p>
+          <ul><li>manter em estrita confidencialidade todas as informações recebidas;</li><li>atuar com ética, integridade e respeito aos direitos fundamentais;</li><li>preservar o sigilo mesmo após o encerramento do mandato ou da relação contratual.</li></ul>
+          <p>Em nosso escritório, o respeito ao sigilo profissional é mais do que uma obrigação legal: é um valor inegociável que permeia toda a nossa atuação.</p>
+        </details>
+      </li>
+    </ul>
+    <p class="motto reveal">Confiança, ética e proteção: princípios que nos guiam.</p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap faq-grid">
+    <div class="reveal">
+      <h2>Antes da primeira <em>conversa</em>.</h2>
+    </div>
+    <div class="reveal">
+      <details><summary>Quanto custa a consulta inicial?</summary><p>O valor depende da complexidade do caso. Entre em contato para uma avaliação.</p></details>
+      <details><summary>Quanto tempo leva um processo?</summary><p>Varia conforme o caso. Ações judiciais podem levar meses ou anos; explicamos cada etapa com clareza desde o início.</p></details>
+      <details><summary>Vocês atendem fora de Londrina?</summary><p>Sim. Atendemos clientes em todo o Paraná e em outros estados.</p></details>
+      <details><summary>Minhas informações ficam em sigilo?</summary><p>Sempre. Seguimos o art. 25 do Código de Ética da OAB e a LGPD; o sigilo permanece mesmo após o fim do mandato.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contato">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <h2>Vamos encontrar a <em>solução ideal</em> juntos.</h2>
+      <ul class="channels">
+        <li><small>WhatsApp</small><a href="https://wa.link/k0qv8b" target="_blank" rel="noopener">(43) 3339-9613</a></li>
+        <li><small>Telefone</small><a href="tel:+554330262696">(43) 3026-2696</a></li>
+        <li><small>E-mail</small><a href="mailto:francoevieiraadvogados@gmail.com">francoevieiraadvogados@gmail.com</a></li>
+        <li><small>Instagram</small><a href="https://www.instagram.com/francoevieiraadvogados/" target="_blank" rel="noopener">@francoevieiraadvogados</a></li>
+        <li><small>Endereço</small><a href="https://www.google.com/maps?cid=551346850502807653" target="_blank" rel="noopener">Travessa Padre Almeida, 45<br>Jardim Petrópolis, Londrina – PR</a></li>
+      </ul>
+    <div class="map">
+    <iframe title="Mapa: Travessa Padre Almeida, 45, Jardim Petrópolis, Londrina" src="https://maps.google.com/maps?q=Franco+e+Vieira+Advogados,+Travessa+Padre+Almeida,+45,+Jardim+Petr%C3%B3polis,+Londrina+-+PR&amp;z=17&amp;hl=pt-BR&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    <a class="btn" href="https://www.google.com/maps?cid=551346850502807653" target="_blank" rel="noopener">Como chegar<svg class="arr" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+  </div>
+    </div>
+    <div class="contact-side">
+    <form class="reveal" id="form">
+      <label>Nome *<input name="nome" required autocomplete="name"></label>
+      <label>Telefone *<input name="tel" type="tel" inputmode="tel" required autocomplete="tel"></label>
+      <label>E-mail<input name="email" type="email" autocomplete="email"></label>
+      <label>Assunto *<textarea name="msg" required></textarea></label>
+      <label class="consent"><input type="checkbox" name="ok" required> Concordo com o uso dos meus dados para retorno do contato, conforme a LGPD.</label>
+      <button class="btn solid" type="submit">Enviar pelo WhatsApp<svg class="arr" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+    </form>
+    </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div class="foot-logo"><img class="mark" src="img/logo.png" alt=""><div class="wm"><b>FRANCO &amp; VIEIRA</b><span>ADVOGADOS</span></div></div>
+    <div><small>Visite-nos</small><p>Travessa Padre Almeida, 45<br>Jardim Petrópolis, Londrina – PR</p></div>
+    <div><small>Fale conosco</small><p><a href="https://wa.link/k0qv8b" target="_blank" rel="noopener">WhatsApp (43) 3339-9613</a><br><a href="tel:+554330262696">Telefone (43) 3026-2696</a><br><a href="mailto:francoevieiraadvogados@gmail.com">francoevieiraadvogados@gmail.com</a></p></div>
+    <div><small>Siga</small><p><a href="https://www.instagram.com/francoevieiraadvogados/" target="_blank" rel="noopener">@francoevieiraadvogados</a></p></div>
+  </div>
+  <div class="wrap foot-bottom"><span>© 2026 Franco &amp; Vieira Advogados. Todos os direitos reservados.</span><span>OAB/PR · Londrina</span></div>
+</footer>
+
+<a class="wa" href="https://wa.link/k0qv8b" target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.2.5.1.6 0l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.1z"/></svg>
+</a>
+
+<script>
+const h=document.querySelector('header'),m=document.getElementById('menu'),b=document.querySelector('.menu-btn');
+const s=()=>h.classList.toggle('solid',scrollY>40);s();addEventListener('scroll',s,{passive:true});
+b.onclick=()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)};
+m.onclick=e=>{if(e.target.tagName==='A'){m.classList.remove('open');b.setAttribute('aria-expanded',false)}};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const links=[...m.querySelectorAll('a')];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+links.forEach(a=>{const t=document.querySelector(a.hash);t&&spy.observe(t)});
+// ponytail: form abre WhatsApp com a mensagem; trocar por backend/e-mail se precisarem guardar contatos
+document.getElementById('form').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
+open('https://wa.me/554333399613?text='+encodeURIComponent(`Olá, sou ${f.get('nome')} (${f.get('tel')}${f.get('email')?', '+f.get('email'):''}). ${f.get('msg')}`),'_blank')};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js" defer></script>
+<script>
+addEventListener('DOMContentLoaded',()=>{if(window.gsap){
+gsap.registerPlugin(ScrollTrigger,SplitText);
+gsap.matchMedia().add('(prefers-reduced-motion: no-preference)',()=>{
+  // abertura: título se monta palavra por palavra, retratos sobem em sequência
+  document.fonts.ready.then(()=>{
+    const h1=SplitText.create('.hero h1',{type:'words'});
+    const tl=gsap.timeline({defaults:{ease:'expo.out'}});
+    tl.from(h1.words,{y:40,opacity:0,duration:1.2,stagger:.07})
+      .from('.hero-team img:nth-child(2)',{yPercent:18,opacity:0,duration:1.6},0.15)
+      .from('.hero-team img:nth-child(1),.hero-team img:nth-child(3)',{yPercent:24,opacity:0,duration:1.6,stagger:.12},0.35)
+      .from('.hero p,.hero .ctas',{y:24,opacity:0,duration:1,stagger:.1},0.7)
+      .from('.hero .facts>div',{y:20,opacity:0,duration:.9,stagger:.08},0.9);
+    // títulos das seções: linhas sobem ao entrar na tela
+    gsap.utils.toArray('section:not(.hero) h2').forEach(el=>{
+      el.classList.remove('reveal');
+      const sp=SplitText.create(el,{type:'lines'});
+      gsap.from(sp.lines,{y:30,opacity:0,duration:1.1,ease:'expo.out',stagger:.08,scrollTrigger:{trigger:el,start:'top 85%'}});
+    });
+  });
+  // retratos com parallax suave ao rolar
+  gsap.to('.hero-team img',{yPercent:i=>[-6,-12,-4][i],ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  // áreas: cartões distribuídos como cartas
+  document.querySelectorAll('.area').forEach(c=>c.classList.remove('reveal'));
+  gsap.from('.area',{y:120,rotate:i=>[-6,2,6,-4,3,-2][i],opacity:0,duration:1.2,ease:'expo.out',stagger:.09,
+    scrollTrigger:{trigger:'.area-grid',start:'top 80%'}});
+  // foto acompanha o mouse
+  // botões magnéticos
+  document.querySelectorAll('.btn').forEach(b=>{
+    const x=gsap.quickTo(b,'x',{duration:.4,ease:'power3'}),y=gsap.quickTo(b,'y',{duration:.4,ease:'power3'});
+    b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();x((e.clientX-r.left-r.width/2)*.18);y((e.clientY-r.top-r.height/2)*.3)});
+    b.addEventListener('pointerleave',()=>{x(0);y(0)});
+  });
+  document.querySelectorAll('.area').forEach(c=>{
+    const img=c.querySelector('img'),x=gsap.quickTo(img,'x',{duration:.6}),y=gsap.quickTo(img,'y',{duration:.6});
+    c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();x((e.clientX-r.left)/r.width*24-12);y((e.clientY-r.top)/r.height*24-12)});
+    c.addEventListener('pointerleave',()=>{x(0);y(0)});
+  });
+});
+}});
+</script>
+</body>
+</html>
