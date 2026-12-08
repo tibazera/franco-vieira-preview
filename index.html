@@ -389,6 +389,16 @@ footer a{color:#AFBCC4}
   .hero-team img:nth-child(2){height:100%;box-shadow:none}
   .hero .wrap{padding-top:120px}
 }
+@media (max-width:900px){.nav{gap:12px}.brand{min-width:0;flex-shrink:1}.menu-btn{flex:none}}
+@media (max-width:480px){
+  .nav.wrap{padding:0 18px}
+  header .brand{gap:9px}
+  header .brand .mark{width:28px}
+  header .brand .wm b{font-size:16px;letter-spacing:.04em}
+  header .brand .wm span{font-size:11px;letter-spacing:.22em}
+  .menu-btn{width:46px;height:46px;padding:0;justify-content:center}
+  .menu-btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LegalService","name":"Franco & Vieira Advogados","foundingDate":"1993","telephone":"+55-43-3026-2696","email":"francoevieiraadvogados@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Travessa Padre Almeida, 45 - Jardim Petrópolis","addressLocality":"Londrina","addressRegion":"PR","addressCountry":"BR"},"areaServed":"BR","sameAs":["https://www.instagram.com/francoevieiraadvogados/"]}</script>
 </head>
@@ -399,7 +409,7 @@ footer a{color:#AFBCC4}
 <header id="top">
   <nav class="wrap nav" aria-label="Principal">
     <a href="#inicio" class="brand" aria-label="Franco &amp; Vieira Advogados — início"><img class="mark" src="img/logo.png" alt=""><div class="wm"><b>FRANCO &amp; VIEIRA</b><span>ADVOGADOS</span></div></a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span>Menu</span></button>
     <ul id="menu">
       <li><a href="#escritorio">O escritório</a></li>
       <li><a href="#areas">Áreas de atuação</a></li>
