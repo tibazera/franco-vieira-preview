@@ -366,6 +366,29 @@ footer a{color:#AFBCC4}
   .area-list img{width:100%;aspect-ratio:16/9;margin-bottom:8px}
   .facts{gap:32px}
 }
+
+/* mobile nav v2 */
+@media (max-width:900px){
+  header{background:rgba(20,32,43,.96)}
+  .nav,header.solid .nav{height:70px}
+  header .brand .mark{width:34px}
+  header .brand .wm b{font-size:19px}
+  header .brand .wm span{font-size:9.5px;letter-spacing:.36em}
+  .menu-btn{display:inline-flex;align-items:center;gap:10px;margin-left:auto;border:1px solid rgba(212,185,135,.45);border-radius:999px;padding:0 16px;color:#fff;font:600 14px var(--sans);letter-spacing:0}
+  .menu-btn::before{content:"";width:16px;height:10px;background:linear-gradient(var(--brass-l),var(--brass-l)) 0 0/100% 1.5px no-repeat,linear-gradient(var(--brass-l),var(--brass-l)) 0 100%/100% 1.5px no-repeat}
+  .nav>ul{position:fixed;inset:70px 0 auto 0;margin:0;display:none;flex-direction:column;gap:0;background:var(--ink);padding:6px 24px 26px;border-top:1px solid rgba(212,185,135,.2);box-shadow:0 24px 40px rgba(0,0,0,.45);max-height:calc(100dvh - 70px);overflow:auto}
+  .nav>ul.open{display:flex}
+  .nav>ul a{display:block;padding:17px 0;font-size:19px;font-family:var(--serif);opacity:1;border-bottom:1px solid rgba(255,255,255,.07)}
+  .nav>ul a::after{display:none}
+  .nav>ul a.on{color:var(--brass-l)}
+  .preview-bar{font-size:11px;bottom:12px;padding:7px 12px}
+  .wa{bottom:56px;width:52px;height:52px}
+  .hero h1{max-width:none;font-size:clamp(40px,11vw,52px)}
+  .hero-team{grid-template-columns:1fr;width:100%;opacity:.28}
+  .hero-team img:nth-child(1),.hero-team img:nth-child(3){display:none}
+  .hero-team img:nth-child(2){height:100%;box-shadow:none}
+  .hero .wrap{padding-top:120px}
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LegalService","name":"Franco & Vieira Advogados","foundingDate":"1993","telephone":"+55-43-3026-2696","email":"francoevieiraadvogados@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Travessa Padre Almeida, 45 - Jardim Petrópolis","addressLocality":"Londrina","addressRegion":"PR","addressCountry":"BR"},"areaServed":"BR","sameAs":["https://www.instagram.com/francoevieiraadvogados/"]}</script>
 </head>
